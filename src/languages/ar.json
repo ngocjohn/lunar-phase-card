@@ -1,0 +1,179 @@
+{
+    "name": "Arabic",
+    "nativeName": "العربية",
+    "card": {
+        "phase": {
+            "firstQuarterMoon": "التربيع الأول",
+            "fullMoon": "البدر",
+            "thirdQuarterMoon": "التربيع الأخير",
+            "newMoon": "المحاق",
+            "waxingCrescentMoon": "هلال متزايد",
+            "waxingGibbousMoon": "أحدب متزايد",
+            "waningCrescentMoon": "هلال متناقص",
+            "waningGibbousMoon": "أحدب متناقص"
+        },
+        "illumination": "الإضاءة",
+        "illuminated": "مضاء",
+        "moonRise": "شروق القمر",
+        "moonSet": "غروب القمر",
+        "moonHigh": "أعلى ارتفاع للقمر",
+        "moonAge": "عمر القمر",
+        "distance": "المسافة",
+        "azimuth": "السمت",
+        "altitude": "الارتفاع",
+        "fullMoon": "البدر",
+        "newMoon": "المحاق",
+        "phaseName": "اسم الطور",
+        "relativeTime": {
+            "days": "أيام",
+            "justNow": "الآن",
+            "minutesAgo": "قبل {0} دقيقة",
+            "hoursAgo": "قبل {0} ساعة",
+            "inMinutes": "بعد {0} دقيقة",
+            "inHours": "بعد {0} ساعة"
+        },
+        "position": "الموقع",
+        "direction": "الاتجاه",
+        "nextPhase": "الطور التالي",
+        "cardinalShort": {
+            "N": "ش",
+            "NNE": "ش ش ق",
+            "NE": "ش ق",
+            "ENE": "ق ش ق",
+            "E": "ق",
+            "ESE": "ق ج ق",
+            "SE": "ج ق",
+            "SSE": "ج ج ق",
+            "S": "ج",
+            "SSW": "ج ج غ",
+            "SW": "ج غ",
+            "WSW": "غ ج غ",
+            "W": "غ",
+            "WNW": "غ ش غ",
+            "NW": "ش غ",
+            "NNW": "ش ش غ"
+        },
+        "underHorizon": "القمر تحت الأفق",
+        "overHorizon": "القمر فوق الأفق",
+        "horizonTitle": "قمر اليوم",
+        "currentTime": "الوقت الحالي",
+        "common": {
+            "now": "الآن"
+        }
+    },
+    "editor": {
+        "viewConfig": {
+            "title": "اللغة ووضع العرض",
+            "description": "إعداد اللغة والخلفية",
+            "customBackground": {
+                "title": "الخلفية",
+                "description": "إعداد خلفية مخصصة"
+            },
+            "theme": {
+                "title": "السمة (اختياري)",
+                "description": "اختر سمة للبطاقة"
+            },
+            "layout": {
+                "title": "خيارات التخطيط",
+                "description": "تعديل تخطيط البطاقة"
+            }
+        },
+        "baseConfig": {
+            "title": "خط العرض وخط الطول",
+            "description": "إعداد خط العرض وخط الطول"
+        },
+        "optionsConfig": {
+            "useDefault": "استخدام إعدادات النظام",
+            "useEntity": "استخدام كيان",
+            "useCustom": "استخدام قيم مخصصة"
+        },
+        "fontOptions": {
+            "title": "تخصيص الخط",
+            "description": "إعداد حجم الخط ولونه",
+            "hideLabel": "إخفاء التسمية",
+            "headerFontConfig": {
+                "title": "خط العنوان",
+                "description": "إعداد خط العنوان"
+            },
+            "labelFontConfig": {
+                "title": "خط التسمية",
+                "description": "إعداد خط التسمية"
+            },
+            "headerFontSize": "حجم خط العنوان",
+            "headerFontColor": "لون خط العنوان",
+            "headerFontStyle": "نمط خط العنوان",
+            "labelFontSize": "حجم خط التسمية",
+            "labelFontColor": "لون خط التسمية",
+            "labelFontStyle": "نمط خط التسمية",
+            "valueFontSize": "حجم خط القيمة"
+        },
+        "graphConfig": {
+            "title": "تخصيص الرسم البياني",
+            "description": "إعداد الرسم البياني",
+            "type": {
+                "title": "نوع الرسم البياني",
+                "description": "اختر نوع الرسم البياني"
+            },
+            "visibility": {
+                "title": "خيارات الظهور",
+                "description": "إخفاء عناصر محددة أو إظهارها"
+            },
+            "customization": {
+                "title": "خيارات التخصيص",
+                "description": "تخصيص الرسم البياني"
+            }
+        },
+        "layoutConfig": {
+            "title": "تخصيص التخطيط",
+            "description": "تعديل تخطيط البطاقة",
+            "hiddenItems": {
+                "title": "العناصر المخفية",
+                "description": "اختر العناصر المراد إخفاؤها في عرض البيانات"
+            }
+        },
+        "compactView": "عرض مضغوط",
+        "showBackground": "إظهار الخلفية",
+        "timeFormat": "نظام 12 ساعة",
+        "mileUnit": "وحدة الميل",
+        "yTicks": "علامات المحور الصادي",
+        "xTicks": "علامات المحور السيني",
+        "showTime": "علامات وقت الشروق والغروب",
+        "showCurrent": "موقع القمر الحالي",
+        "showLegend": "إظهار وسيلة الإيضاح",
+        "showHighest": "إظهار أعلى موقع للقمر",
+        "calendarModal": "التقويم في نافذة منبثقة",
+        "hideButtons": "إخفاء الأزرار",
+        "titleHelper": {
+            "compactView": "إظهار عرض مضغوط",
+            "showBackground": "إظهار خلفية",
+            "timeFormat": "تحديد نظام الوقت (12 أو 24 ساعة)",
+            "mileUnit": "يُستخدم الكيلومتر عند التعطيل",
+            "yTicks": "إظهار علامات المحور الصادي",
+            "xTicks": "إظهار علامات المحور السيني",
+            "showTime": "إظهار علامات وقت الشروق والغروب",
+            "showCurrent": "إظهار موقع القمر الحالي",
+            "showLegend": "إظهار وسيلة إيضاح",
+            "showHighest": "إظهار أعلى موقع للقمر",
+            "calendarModal": "سيُعرض التقويم في نافذة منبثقة",
+            "hideButtons": "سيتم إخفاء أزرار العنوان",
+            "useDefault": "استخدام خط العرض وخط الطول من النظام",
+            "useEntity": "استخدام خط العرض وخط الطول من كيان",
+            "useCustom": "استخدام خط عرض وخط طول مخصصين",
+            "hideLabel": "إخفاء التسمية في العرض المضغوط"
+        },
+        "placeHolder": {
+            "latitude": "أدخل خط العرض",
+            "longitude": "أدخل خط الطول",
+            "customBackground": "رابط الصورة أو مسارها",
+            "language": "اختر اللغة",
+            "moonPosition": "اختر موقع القمر في البطاقة",
+            "defaultCard": "اختر البطاقة الافتراضية",
+            "yTicksPosition": "موقع علامات المحور الصادي",
+            "legendPosition": "موقع وسيلة الإيضاح",
+            "legendAlign": "محاذاة وسيلة الإيضاح",
+            "graphType": "نوع الرسم البياني",
+            "compactMode": "الوضع المضغوط",
+            "themeMode": "وضع السمة"
+        }
+    }
+}

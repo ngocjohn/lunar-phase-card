@@ -45,6 +45,7 @@
 
 | Lange Code   | Name                     | Native Name              |
 |--------------|--------------------------|--------------------------|
+| `ar`         | Arabic                   | العربية                  |
 | `ca`         | Catalan                  | Català                   |
 | `cs`         | Czech                    | Čeština                  |
 | `da`         | Danish                   | Dansk                    |
