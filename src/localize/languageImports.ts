@@ -1,5 +1,6 @@
 // This file is generated automatically by the generate-lang-imports script. Do not modify it manually.
 
+import * as ar from '../languages/ar.json';
 import * as ca from '../languages/ca.json';
 import * as cs from '../languages/cs.json';
 import * as da from '../languages/da.json';
@@ -25,6 +26,7 @@ import * as vi from '../languages/vi.json';
 import * as zh_Hans from '../languages/zh-Hans.json';
 
 const languages: any = {
+  ar: ar,
   ca: ca,
   cs: cs,
   da: da,
@@ -51,6 +53,7 @@ const languages: any = {
 };
 
 export const languageOptions = [
+  { key: 'ar', name: ar.name, nativeName: ar.nativeName },
   { key: 'ca', name: ca.name, nativeName: ca.nativeName },
   { key: 'cs', name: cs.name, nativeName: cs.nativeName },
   { key: 'da', name: da.name, nativeName: da.nativeName },
@@ -77,6 +80,7 @@ export const languageOptions = [
 ];
 
 export const langFiles: Record<string, unknown> = {
+  ar,
   ca,
   cs,
   da,
@@ -102,6 +106,6 @@ export const langFiles: Record<string, unknown> = {
   'zh-Hans': zh_Hans,
 };
 
-export const langKeys = ['ca', 'cs', 'da', 'de', 'en', 'es', 'fr', 'id', 'it', 'ko', 'lt', 'nl', 'pl', 'pt', 'ru', 'sk', 'sr-Latn', 'sr', 'sv', 'tr', 'uk', 'vi', 'zh-Hans'] as const;
+export const langKeys = ['ar', 'ca', 'cs', 'da', 'de', 'en', 'es', 'fr', 'id', 'it', 'ko', 'lt', 'nl', 'pl', 'pt', 'ru', 'sk', 'sr-Latn', 'sr', 'sv', 'tr', 'uk', 'vi', 'zh-Hans'] as const;
 
 export { languages };
