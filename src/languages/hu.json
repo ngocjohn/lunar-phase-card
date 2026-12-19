@@ -1,0 +1,179 @@
+{
+    "name": "Hungarian",
+    "nativeName": "Magyar",
+    "card": {
+        "phase": {
+            "firstQuarterMoon": "Első negyed",
+            "fullMoon": "Telihold",
+            "thirdQuarterMoon": "Utolsó negyed",
+            "newMoon": "Újhold",
+            "waxingCrescentMoon": "Növő holdsarló",
+            "waxingGibbousMoon": "Növő domború hold",
+            "waningCrescentMoon": "Fogyó holdsarló",
+            "waningGibbousMoon": "Fogyó domború hold"
+        },
+        "illumination": "Megvilágítottság",
+        "illuminated": "megvilágított",
+        "moonRise": "Holdkelte",
+        "moonSet": "Holdnyugta",
+        "moonHigh": "Felső delelés",
+        "moonAge": "Hold kora",
+        "distance": "Távolság",
+        "azimuth": "Irányszög",
+        "altitude": "Magassági szög",
+        "fullMoon": "Telihold",
+        "newMoon": "Újhold",
+        "phaseName": "Fázisnév",
+        "relativeTime": {
+            "days": "nap",
+            "justNow": "épp most",
+            "minutesAgo": "{0} perccel ezelőtt",
+            "hoursAgo": "{0} órája",
+            "inMinutes": "{0} perc múlva",
+            "inHours": "{0} óra múlva"
+        },
+        "position": "Elhelyezkedés",
+        "direction": "Irány",
+        "nextPhase": "Következő fázis",
+        "cardinalShort": {
+            "N": "É",
+            "NNE": "ÉÉK",
+            "NE": "ÉK",
+            "ENE": "KÉK",
+            "E": "K",
+            "ESE": "KDK",
+            "SE": "DK",
+            "SSE": "DDK",
+            "S": "D",
+            "SSW": "DDNy",
+            "SW": "DNy",
+            "WSW": "NyDNy",
+            "W": "Ny",
+            "WNW": "NyÉNy",
+            "NW": "ÉNy",
+            "NNW": "ÉÉNy"
+        },
+        "underHorizon": "Hold a látóhatár alatt",
+        "overHorizon": "Hold a látóhatár felett",
+        "horizonTitle": "A hold ma",
+        "currentTime": "Jelenlegi idő",
+        "common": {
+            "now": "Most"
+        }
+    },
+    "editor": {
+        "viewConfig": {
+            "title": "Nyelv és megjelenés",
+            "description": "Nyelv és háttér beállítása",
+            "customBackground": {
+                "title": "Háttér",
+                "description": "Egyedi háttér beállítása"
+            },
+            "theme": {
+                "title": "Téma (opcionális)",
+                "description": "A téma kiválasztása a kártyához"
+            },
+            "layout": {
+                "title": "Elrendezési lehetőségek",
+                "description": "A kártya elrendezésének módosítása"
+            }
+        },
+        "baseConfig": {
+            "title": "Szélesség és hosszúság",
+            "description": "A földrajzi szélesség és hosszúság megadása"
+        },
+        "optionsConfig": {
+            "useDefault": "Rendszerbeállítás használata",
+            "useEntity": "Entitás használata",
+            "useCustom": "Egyéni beállítás használata"
+        },
+        "fontOptions": {
+            "title": "Betűtípus testreszabása",
+            "description": "A betűtípus méretének és színének testreszabása",
+            "hideLabel": "Felirat elrejtése",
+            "headerFontConfig": {
+                "title": "Fejléc betűtípusa",
+                "description": "A fejléc betűtípusának beállítása"
+            },
+            "labelFontConfig": {
+                "title": "Felirat betűtípusa",
+                "description": "A felirat betűtípusának beállítása"
+            },
+            "headerFontSize": "Fejlécszöveg betűmérete",
+            "headerFontColor": "Fejlécszöveg színe",
+            "headerFontStyle": "Fejlécszöveg stílusa",
+            "labelFontSize": "Feliratszöveg betűmérete",
+            "labelFontColor": "Feliratszöveg színe",
+            "labelFontStyle": "Feliratszöveg stílusa",
+            "valueFontSize": "Értékadatok betűmérete"
+        },
+        "graphConfig": {
+            "title": "Grafikonbeállítás",
+            "description": "A grafikon beállításainak megadása",
+            "type": {
+                "title": "Grafikontípus",
+                "description": "Válaszd ki a grafikon típusát"
+            },
+            "visibility": {
+                "title": "Láthatóság beállítása",
+                "description": "Adott elemek megjelenítése vagy elrejtése"
+            },
+            "customization": {
+                "title": "Testreszabási lehetőségek",
+                "description": "A grafikon testreszabása"
+            }
+        },
+        "layoutConfig": {
+            "title": "Elrendezés testreszabása",
+            "description": "A kártya elrendezésének módosítása",
+            "hiddenItems": {
+                "title": "Rejtett elemek",
+                "description": "A kiválasztott elemek elrejtése az adat nézetben"
+            }
+        },
+        "compactView": "Kompakt nézet",
+        "showBackground": "Háttér megjelenítése",
+        "timeFormat": "12-órás időformátum",
+        "mileUnit": "Mérföld használata",
+        "yTicks": "Y tengely beosztása",
+        "xTicks": "X tengely beosztása",
+        "showTime": "Holdnyugta/holdkelte időjelölők",
+        "showCurrent": "Hold jelenlegi helyzete",
+        "showLegend": "Jelmagyarázat megjelenítése",
+        "showHighest": "Felső delelés helyének megjelenítése",
+        "calendarModal": "Felugró naptár",
+        "hideButtons": "Gombok elrejtése",
+        "titleHelper": {
+            "compactView": "Kompakt nézet jelenjen meg",
+            "showBackground": "Jelenjen meg háttér",
+            "timeFormat": "Időformátum beállítása (12-órás vagy 24-órás)",
+            "mileUnit": "Kilométer használata egyébként",
+            "yTicks": "Y tengely feliratainak megjelenítése",
+            "xTicks": "X tengely feliratainak megjelenítése",
+            "showTime": "Jelenítse meg a holdnyugta/holdkelte jelölőket",
+            "showCurrent": "Mutassa a hold jelenlegi elhelyezkedését",
+            "showLegend": "Jelenítsen meg jelmagyarázatot",
+            "showHighest": "Jelenítse meg a felső delelés helyét",
+            "calendarModal": "A naptár felugró ablakban jelenik meg",
+            "hideButtons": "A fejléc gombjainak elrejtése",
+            "useDefault": "A rendszer földrajzi szélesség és hosszúság adatainak használata",
+            "useEntity": "Entitás földrajzi szélesség és hosszúság adatainak használata",
+            "useCustom": "Egyéni földrajzi szélesség és hosszúság használata",
+            "hideLabel": "Felirat elrejtése kompakt nézetben"
+        },
+        "placeHolder": {
+            "latitude": "Földrajzi szélesség bevitele",
+            "longitude": "Földrajzi hosszúság bevitele",
+            "customBackground": "URL vagy a kép elérési útja",
+            "language": "Nyelv kiválasztása",
+            "moonPosition": "Hold helyzetének kiválasztása a kártyán",
+            "defaultCard": "Alapértelmezett kártya kiválasztása",
+            "yTicksPosition": "Y tengely jelölőinek helye",
+            "legendPosition": "Jelmagyarázat helye",
+            "legendAlign": "Jelmagyarázat igazítása",
+            "graphType": "Grafikontípus",
+            "compactMode": "Kompakt nézet",
+            "themeMode": "Téma mód"
+        }
+    }
+}
